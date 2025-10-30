@@ -13,11 +13,17 @@ const { data: pokemons } = usePokemons();
 </script>
 
 <template>
-  <div class="grid grid-cols-4 gap-4 py-4">
-    <RouterLink v-for="({ name }, index) in pokemons.results" :key="name" :to="{ name: '/[name]', params: { name } }"
-      class="bg-gray-100 border border-gray-300 grid place-items-center rounded-lg px-4 py-12 text-center capitalize">
-      <img :src="`https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${index + 1}.png`"
-        class="[image-rendering:pixelated]" />
+  <div class="grid grid-cols-4 gap-4">
+    <RouterLink
+      v-for="({ name }, index) in pokemons.results"
+      :key="name"
+      :to="{ name: '/[name]', params: { name } }"
+      class="grid place-items-center rounded-lg border border-gray-300 bg-gray-100 px-4 py-12 text-center capitalize"
+    >
+      <img
+        :src="`https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${index + 1}.png`"
+        class="[image-rendering:pixelated]"
+      />
       {{ name }}
     </RouterLink>
   </div>

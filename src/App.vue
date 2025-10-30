@@ -6,7 +6,7 @@ import { PiniaColadaDevtools } from '@pinia/colada-devtools';
 
 <template>
   <Nav />
-  <main class="mx-auto max-w-7xl sm:px-6 lg:px-8">
+  <main class="mx-auto max-w-7xl p-4">
     <RouterView />
   </main>
 
