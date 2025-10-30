@@ -1,10 +1,10 @@
 <template>
-  <nav class="p-3 bg-gray-800 text-white">
-    <ul class="flex gap-3 list-none m-0 p-0">
+  <nav class="bg-gray-800 p-3 text-white">
+    <ul class="m-0 flex list-none gap-3 p-0">
       <li>
         <router-link
           to="/"
-          class="text-gray-200 no-underline py-1.5 px-2 rounded hover:bg-gray-700"
+          class="rounded px-2 py-1.5 text-gray-200 no-underline hover:bg-gray-700"
           active-class="bg-gray-900"
           >Home</router-link
         >
@@ -12,7 +12,7 @@
       <li>
         <router-link
           to="/test"
-          class="text-gray-200 no-underline py-1.5 px-2 rounded hover:bg-gray-700"
+          class="rounded px-2 py-1.5 text-gray-200 no-underline hover:bg-gray-700"
           active-class="bg-gray-900"
           >Test</router-link
         >
@@ -20,7 +20,7 @@
       <li>
         <router-link
           to="/second-test"
-          class="text-gray-200 no-underline py-1.5 px-2 rounded hover:bg-gray-700"
+          class="rounded px-2 py-1.5 text-gray-200 no-underline hover:bg-gray-700"
           active-class="bg-gray-900"
           >Second Test</router-link
         >

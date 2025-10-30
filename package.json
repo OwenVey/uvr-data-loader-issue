@@ -16,13 +16,16 @@
     "format": "prettier . --write"
   },
   "dependencies": {
+    "@pinia/colada": "^0.17.6",
     "@tailwindcss/vite": "^4.1.16",
     "pinia": "^3.0.3",
+    "pokenode-ts": "^1.20.0",
     "tailwindcss": "^4.1.16",
     "vue": "^3.5.22",
     "vue-router": "^4.6.3"
   },
   "devDependencies": {
+    "@pinia/colada-devtools": "^0.1.7",
     "@tsconfig/node22": "^22.0.2",
     "@types/node": "^22.18.11",
     "@vitejs/plugin-vue": "^6.0.1",
@@ -33,7 +36,8 @@
     "eslint-plugin-vue": "~10.5.1",
     "jiti": "^2.6.1",
     "npm-run-all2": "^8.0.4",
-    "prettier": "3.6.2",
+    "prettier": "^3.6.2",
+    "prettier-plugin-tailwindcss": "^0.7.1",
     "typescript": "~5.9.3",
     "unplugin-vue-router": "^0.16.0",
     "vite": "^7.1.12",
