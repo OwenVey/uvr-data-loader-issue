@@ -16,7 +16,7 @@
     "format": "prettier . --write"
   },
   "dependencies": {
-    "@pinia/colada": "^0.17.6",
+    "@pinia/colada": "^0.18.1",
     "@tailwindcss/vite": "^4.1.16",
     "pinia": "^3.0.3",
     "pokenode-ts": "^1.20.0",
@@ -25,7 +25,7 @@
     "vue-router": "^4.6.3"
   },
   "devDependencies": {
-    "@pinia/colada-devtools": "^0.1.7",
+    "@pinia/colada-devtools": "^0.1.9",
     "@tsconfig/node22": "^22.0.2",
     "@types/node": "^22.18.11",
     "@vitejs/plugin-vue": "^6.0.1",
@@ -39,7 +39,7 @@
     "prettier": "^3.6.2",
     "prettier-plugin-tailwindcss": "^0.7.1",
     "typescript": "~5.9.3",
-    "unplugin-vue-router": "^0.16.0",
+    "unplugin-vue-router": "^0.19.0",
     "vite": "^7.1.12",
     "vite-plugin-vue-devtools": "^8.0.3",
     "vue-tsc": "^3.1.2"
